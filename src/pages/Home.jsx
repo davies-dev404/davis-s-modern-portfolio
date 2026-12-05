@@ -115,7 +115,7 @@ export default function Home() {
                   size="lg"
                   className="rounded-full font-medium bg-[#3444da] hover:bg-[#6d7cff] text-white px-7 py-6 shadow-lg transition-all"
                 >
-                  <a href="https://makaziflow.afrinextech.co.ke" target="_blank" rel="noopener noreferrer">
+                  <a href="https://makaziflow.co.ke" target="_blank" rel="noopener noreferrer">
                     Launch MakaziFlow <ExternalLink className="ml-2 h-4 w-4" />
                   </a>
                 </Button>
@@ -132,7 +132,7 @@ export default function Home() {
 
             <div className="lg:col-span-5">
               <a
-                href="https://makaziflow.afrinextech.co.ke"
+                href="https://makaziflow.co.ke"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 p-4 shadow-xl hover:border-white/40 transition-all group"

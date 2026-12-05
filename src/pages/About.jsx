@@ -149,7 +149,7 @@ export default function About() {
               <p className="text-white/70 leading-relaxed">
                 Beyond client engineering, AfriNex Tech builds proprietary SaaS products tailored to African markets — including our flagship platform{" "}
                 <a
-                  href="https://makaziflow.afrinextech.co.ke"
+                  href="https://makaziflow.co.ke"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-[#a0b3ff] hover:text-white underline underline-offset-4 font-medium"

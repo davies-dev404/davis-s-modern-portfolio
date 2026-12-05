@@ -273,7 +273,7 @@ export const projects = [
       "Management"
     ],
     "github": "https://github.com/davies-dev404/rental-manager",
-    "demo": "https://makaziflow.afrinextech.co.ke",
+    "demo": "https://makaziflow.co.ke",
     "featured": true
   },
   {

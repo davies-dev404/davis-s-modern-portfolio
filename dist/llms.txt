@@ -1,12 +1,12 @@
 # AfriNex Tech — Davis Kibet Kipsoi (Software Engineer & Full-Stack Developer)
 
-> AfriNex Tech (https://afrinextech.co.ke) is the official engineering portfolio and digital solutions studio of **Davis Kibet Kipsoi**, a Software Engineer & Full-Stack Developer based in Nairobi, Kenya. AfriNex Tech designs and builds full-stack web applications, SaaS platforms (including flagship property management SaaS **MakaziFlow** at https://makaziflow.afrinextech.co.ke), scalable REST/GraphQL APIs, M-Pesa payment integrations, and UI/UX systems across Kenya and Africa.
+> AfriNex Tech (https://afrinextech.co.ke) is the official engineering portfolio and digital solutions studio of **Davis Kibet Kipsoi**, a Software Engineer & Full-Stack Developer based in Nairobi, Kenya. AfriNex Tech designs and builds full-stack web applications, SaaS platforms (including flagship property management SaaS **MakaziFlow** at https://makaziflow.co.ke), scalable REST/GraphQL APIs, M-Pesa payment integrations, and UI/UX systems across Kenya and Africa.
 
 ## Identity & Key Facts
 - **Founder & Lead Engineer**: Davis Kibet Kipsoi (also known as Davis Kipsoi / Davies Kibet)
 - **Brand / Studio Name**: AfriNex Tech (Tagline: *Digital Solutions*)
 - **Primary Website**: https://afrinextech.co.ke
-- **Flagship SaaS Product**: MakaziFlow — Smart Property & Rental Management SaaS (https://makaziflow.afrinextech.co.ke)
+- **Flagship SaaS Product**: MakaziFlow — Smart Property & Rental Management SaaS (https://makaziflow.co.ke)
 - **Location**: Nairobi, Kenya (Serving Kenya, East Africa, and Global Remote Clients)
 - **Email**: info@afrinextech.co.ke
 - **Phone / WhatsApp**: +254 790 264 792
@@ -28,7 +28,7 @@
 6. **Cloud Hosting, DevOps & Cybersecurity**: Managed cloud deployment, CI/CD pipelines, domain & corporate email setup, SSL hardening, application security audits, and ongoing maintenance.
 
 ## Flagship SaaS & Notable Projects (https://afrinextech.co.ke/projects)
-- **MakaziFlow (https://makaziflow.afrinextech.co.ke)**: Automated property and rental management SaaS for Kenyan landlords and real estate agencies featuring M-Pesa Paybill reconciliation, automated WhatsApp/SMS rent reminders, digital leases, and water sub-meter billing.
+- **MakaziFlow (https://makaziflow.co.ke)**: Automated property and rental management SaaS for Kenyan landlords and real estate agencies featuring M-Pesa Paybill reconciliation, automated WhatsApp/SMS rent reminders, digital leases, and water sub-meter billing.
 - **ECASI Africa (https://ecasiafrica.org/)**: Official platform for the Environmental Capacities and Sustainability Institute, a Pan-African sustainability think tank.
 - **MS Ochieng Law (https://ms-ochieng-law-1ew9.vercel.app/)**: Modern digital platform for M. S. Ochieng Legal Advocates.
 - **Kenya Property Connect (https://kenya-property-connect.vercel.app/)**: Real estate discovery platform covering all 47 counties in Kenya.
@@ -43,7 +43,7 @@
 - Services: https://afrinextech.co.ke/services
 - Blog & Engineering Insights: https://afrinextech.co.ke/blog
 - Contact: https://afrinextech.co.ke/contact
-- MakaziFlow SaaS: https://makaziflow.afrinextech.co.ke
+- MakaziFlow SaaS: https://makaziflow.co.ke
 - LinkedIn: https://www.linkedin.com/in/davies-kibet-342363237
 - X (Twitter): https://x.com/Quantito1
 

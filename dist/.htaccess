@@ -11,6 +11,10 @@
   RewriteCond %{HTTP_HOST} ^www\.afrinextech\.co\.ke$ [NC]
   RewriteRule ^(.*)$ https://afrinextech.co.ke/$1 [L,R=301]
 
+  # Redirect legacy makaziflow subdomain to makaziflow.co.ke
+  RewriteCond %{HTTP_HOST} ^makaziflow\.afrinextech\.co\.ke$ [NC]
+  RewriteRule ^(.*)$ https://makaziflow.co.ke/$1 [L,R=301]
+
   # Serve existing files and directories directly
   RewriteRule ^index\.html$ - [L]
   RewriteCond %{REQUEST_FILENAME} !-f

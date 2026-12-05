@@ -83,7 +83,7 @@ export function Footer() {
             </h3>
             <div className="flex flex-col gap-2">
               <a
-                href="https://makaziflow.afrinextech.co.ke"
+                href="https://makaziflow.co.ke"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 text-[#a0b3ff] hover:text-white font-display font-medium transition-colors text-xs sm:text-sm"
